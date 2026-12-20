@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "title": "Stranger Things",
+    "category": "Trending",
+    "rating": 4.8,
+    "year": 2022,
+    "description": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces and one strange little girl.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/49WJfeN0moxb9IPfGn8AIqMGskD.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/56v2KjBlU4XaOv9rVYEQypROD7P.jpg",
+    "streamUrl": "https://www.sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4",
+    "streamUrlBackup": "https://www.w3schools.com/html/mov_bbb.mp4"
+  },
+  {
+    "id": "2",
+    "title": "The Dark Knight",
+    "category": "Action",
+    "rating": 4.9,
+    "year": 2008,
+    "description": "When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hkBaDkMWbLaf8B1lsWsKX7Ew3Xq.jpg",
+    "streamUrl": "https://www.sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4",
+    "streamUrlBackup": "https://www.w3schools.com/html/mov_bbb.mp4"
+  },
+  {
+    "id": "3",
+    "title": "Squid Game",
+    "category": "Trending",
+    "rating": 4.7,
+    "year": 2021,
+    "description": "Hundreds of cash-strapped players accept a strange invitation to compete in children's games. Inside, a tempting prize awaits with deadly high stakes.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/dDlEmu3EZ0Pgg93K2SVNLCjCSvE.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/oaGvImBSgvVADJAvkTnmJWOUSw0.jpg",
+    "streamUrl": "https://www.sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4",
+    "streamUrlBackup": "https://www.w3schools.com/html/mov_bbb.mp4"
+  },
+  {
+    "id": "4",
+    "title": "Extraction 2",
+    "category": "Action",
+    "rating": 4.5,
+    "year": 2023,
+    "description": "Back from the brink of death, highly skilled commando Tyler Rake takes on another dangerous mission: saving the imprisoned family of a ruthless Georgian gangster.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/7gKI9hpEMcZUQpNgKrkDzJpbnNS.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ovM06PdF3M8wvKb06i4sjW2xoww.jpg",
+    "streamUrl": "https://www.sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4",
+    "streamUrlBackup": "https://www.w3schools.com/html/mov_bbb.mp4"
+  },
+  {
+    "id": "5",
+    "title": "The Conjuring",
+    "category": "Horror",
+    "rating": 4.6,
+    "year": 2013,
+    "description": "Paranormal investigators Ed and Lorraine Warren work to help a family terrorized by a dark presence in their secluded farmhouse.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/wVYMkcfXjUllWqZqUPaNHjX9Xf1.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/9pGLuvOq1Q6s9uK2fW37r5k1T5c.jpg",
+    "streamUrl": "https://www.sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4",
+    "streamUrlBackup": "https://www.w3schools.com/html/mov_bbb.mp4"
+  },
+  {
+    "id": "6",
+    "title": "IT",
+    "category": "Horror",
+    "rating": 4.3,
+    "year": 2017,
+    "description": "In the summer of 1989, a group of bullied kids band together to destroy a shape-shifting monster, which disguises itself as a clown and preys on the children of Derry, Maine.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/9E2y5Q7WlCVNEhP5GiVTjhEhx1o.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/tcheoA2nPATCm8vvXwEPhLfOkWl.jpg",
+    "streamUrl": "https://www.sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4",
+    "streamUrlBackup": "https://www.w3schools.com/html/mov_bbb.mp4"
+  }
+]
